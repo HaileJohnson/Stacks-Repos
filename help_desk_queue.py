@@ -68,7 +68,7 @@ def run_help_desk():
 
 
         elif choice == "3":
-            next_customer = help_desk_queue,peek()
+            next_customer = help_desk_queue.peek()
             if next_customer:
                 print(f"Next customer to be helped: {next_customer}")
 
